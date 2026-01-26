@@ -18,6 +18,15 @@ function App() {
           <li>
             <Link to="profile/spinach">Spinach Profile page</Link>
           </li>
+          <li>
+            <Link to="info/good/good">Some good info here</Link>
+          </li>
+          <li>
+            <Link to="info/bad/bad">Some bad info here</Link>
+          </li>
+          <li>
+            <Link to="info/uwut">Some non-info here</Link>
+          </li>
         </ul>
       </nav>
     </div>
